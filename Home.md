@@ -12,7 +12,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:lunar_dealer"**: makes the player deal {1.5, 1.25, 1, 0.75, 0.5, 0.75, 1, 1.25}x damage depending on the moon phase {full moon, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
 
-**"extraorigins:lunar_taker"**: makes the player take {1.5, 1.25, 1, 0.75, 0.5, 0.75, 1, 1.25}x damage depending on the moon phase {full moon, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
+**"extraorigins:lunar_taker"**: makes the player take {0.5, 0.75, 1, 1.25, 1.5, 1.25, 1, 0.75}x damage depending on the moon phase {full moon, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
 
 **"extraorigins:night_vision"**: gives night vision under all circumstances
 
