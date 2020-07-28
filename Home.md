@@ -1,0 +1,42 @@
+Welcome to the extra-origins wiki!
+
+For the use of data packs, here are the identifiers for the powers added by this mod:
+
+"extraorigins:bite_sized"
+-decreases max health by 10
+-decreases movement speed by 0.05
+-decreases attack range by 1
+-decreases reach by 2
+-changes the player size to 1/4 of the default player size
+-makes the player immune to CACTUS and SWEET_BERRY_BUSH damage sources
+-changes jump velocity to 0.5
+-reduces monster aggro range to 1/4 of their normal range
+
+"extraorigins:small_appetite"
+-makes the player exhaustion decrease slower
+
+"extraorigins:lightweight"
+-makes the player immune to FALL and FLY_INTO_WALL damage sources
+
+"extraorigins:weak"
+-makes the player deal 2/3 damage for melee hits
+
+"extraorigins:lunar_dealer"
+-makes the player deal {1.5, 1.25, 1, 0.75, 0.5, 0.75, 1, 1.25}x damage depending on the moon phase {full, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
+
+"extraorigins:lunar_take"
+-makes the player take {1.5, 1.25, 1, 0.75, 0.5, 0.75, 1, 1.25}x damage depending on the moon phase {full, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
+
+"extraorigins:night_vision"
+-gives night vision under all circumstances
+
+"extraorigins:photosynthesis"
+-disables the ability to eat any food
+-makes the player have a 1/80 chance regenerate food shanks when exposed to the sun (the same conditions it takes for a zombie to burn) every tick
+
+"extraorigins:absorbing"
+-makes the player deal 1.5x damage when wet
+
+"extraorigins:flammable"
+-makes the player take 2x fire damage (this includes anything tagged as fire, such as being in fire, being on fire, damage from lava, etc)
+-makes the player have a 1/20 chance to regenerate 1 health per tick when wet
