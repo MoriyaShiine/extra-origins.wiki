@@ -18,6 +18,6 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:photosynthesis"**: disables the ability to eat any food, makes the player have a 1/80 chance regenerate food shanks when exposed to the sun (the same conditions it takes for a zombie to burn) every tick
 
-**"extraorigins:absorbing"**: makes the player deal 1.5x damage when wet
+**"extraorigins:absorbing"**: makes the player deal 1.5x damage when wet, makes the player have a 1/20 chance to regenerate 1 health per tick when wet
 
-**"extraorigins:flammable"**: makes the player take 2x fire damage (this includes anything tagged as fire, such as being in fire, being on fire, damage from lava, etc), makes the player have a 1/20 chance to regenerate 1 health per tick when wet
+**"extraorigins:flammable"**: makes the player take 2x fire damage (this includes anything tagged as fire, such as being in fire, being on fire, damage from lava, etc)
