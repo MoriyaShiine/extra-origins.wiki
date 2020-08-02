@@ -32,8 +32,10 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:all_that_glitters"**: makes the player deal +2 damage with gold tools, makes piglins neutral to the player
 
-**"extraorigins:all_that_glitters_dummy" (hidden)**: makes the player take 10% less damage for each gold armor piece they wear
+**"extraorigins:all_that_glitters_dummy" (hidden)**: makes the player take 8% less damage for each gold armor piece they wear
 
 **"extraorigins:crossbow_master"**: makes the player deal 2x damage with crossbows
 
 **"extraorigins:homesick"**: when outside of the nether, the player becomes undead and immune to fire, but slower
+
+**"extraorigins:flabby"**: decreases max health by 4
