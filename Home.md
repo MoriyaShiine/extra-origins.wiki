@@ -30,7 +30,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 **"extraorigins:glass_cannon_dummy" (hidden)**: makes the player take 2x damage
 
 
-**"extraorigins:all_that_glitters"**: makes the player deal +2 damage with gold tools
+**"extraorigins:all_that_glitters"**: makes the player deal +2 damage with gold tools, makes piglins neutral to the player
 
 **"extraorigins:all_that_glitters_dummy" (hidden)**: makes the player take 10% less damage for each gold armor piece they wear
 
