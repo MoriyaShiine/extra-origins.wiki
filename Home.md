@@ -8,7 +8,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:lightweight"**: makes the player immune to FALL and FLY_INTO_WALL damage sources
 
-**"extraorigins:weak"**: makes the player deal 2/3 damage for melee hits
+**"extraorigins:weak"**: makes the player deal 2/3x damage for melee hits
 
 **"extraorigins:lunar_dealer"**: makes the player deal {1.5, 1.25, 1, 0.75, 0.5, 0.75, 1, 1.25}x damage depending on the moon phase {full moon, waning gibbous, last quarter, waning crescent, new moon, waxing crescent, first quarter, waxing gibbous}
 
@@ -16,7 +16,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:night_vision"**: gives night vision under all circumstances
 
-**"extraorigins:photosynthesis"**: disables the ability to eat any food, makes the player have a 1/80 chance regenerate food shanks when exposed to the sun (the same conditions it takes for a zombie to burn) every tick
+**"extraorigins:photosynthesis"**: disables the ability to eat any food, makes the player have a 1/80 chance regenerate 1 food shank and saturation when exposed to the sun (the same conditions it takes for a zombie to burn) every tick
 
 **"extraorigins:absorbing"**: makes the player deal 1.5x damage when wet, makes the player have a 1/20 chance to regenerate 1 health per tick when wet
 
