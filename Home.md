@@ -22,7 +22,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:flammable"**: makes the player take 2x fire damage (this includes anything tagged as fire, such as being in fire, being on fire, damage from lava, etc)
 
-**"extraorigins:inorganic"**: makes the player immune to STARVE, DROWN, CACTUS, SWEET_BERRY_BUSH, IN_WALL, FALLING_BLOCK, and thorns enchantment damage sources, makes the player unable to eat, makes the player always have 0 hunger, makes the player immune to all potion effects, regenerates 1 health every 20 ticks
+**"extraorigins:inorganic"**: makes the player immune to STARVE, DROWN, CACTUS, SWEET_BERRY_BUSH, IN_WALL, FALLING_BLOCK, and thorns enchantment damage sources, makes the player unable to eat, makes the player always have 0 hunger, makes the player immune to all potion effects except Bad Omen, regenerates 1 health every 20 ticks
 
 **"extraorigins:glass_cannon"**: makes the player deal 2x damage
 
