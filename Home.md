@@ -2,7 +2,7 @@ Welcome to the extra-origins wiki!
 
 For the use of data packs, here are the identifiers for the powers added by this mod:
 
-**"extraorigins:bite_sized"**: decreases max health by 10, decreases movement speed by 0.05, decreases attack range by 1, decreases reach by 2, changes the player size to 1/4 of the default player size, makes the player immune to CACTUS, SWEET_BERRY_BUSH, and thorns enchantment damage sources, changes jump velocity to 0.5, reduces monster aggro range to 1/4 of their normal range
+**"extraorigins:bite_sized"**: decreases max health by 10, decreases movement speed by 0.05, decreases attack range by 1, decreases reach by 2, changes the player size to 1/4 of the default player size, makes the player immune to CACTUS, SWEET_BERRY_BUSH, and thorns enchantment damage sources, changes jump velocity to base * 0.6, reduces monster aggro range to 1/4 of their normal range
 
 **"extraorigins:small_appetite"**: makes the player exhaustion decrease slower
 
