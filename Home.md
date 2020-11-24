@@ -26,7 +26,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:glass_cannon_dummy" (hidden)**: makes the player take 2x damage
 
-**"extraorigins:all_that_glitters"**: makes the player deal +2 damage with gold tools, makes the player take 8% less damage for each gold armor piece they wear, makes gold tools degrade 16x times slower, makes gold armor degrade 4x slower, makes piglins and piglin brutes passive to the player
+**"extraorigins:all_that_glitters"**: makes the player deal +2 damage with gold tools, makes the player take 8% less damage for each gold armor piece they wear, makes gold tools degrade 16x times slower, makes gold armor degrade 4x slower, makes piglins neutral to the player
 
 **"extraorigins:crossbow_master"**: makes the player deal 2x damage with crossbows
 
