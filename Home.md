@@ -4,7 +4,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:green_thumb"**: player can use the origin power keybind to bone meal blocks at the cost of 3 exhaustion
 
-**"extraorigins:photosynthesis"**: makes the player have a 1/80 chance to regenerate 1 food shank and saturation when exposed to the sun (the same conditions it takes for a zombie to burn) every tick
+**"extraorigins:photosynthesis"**: makes the player have a 1/80 chance to regenerate 1 food shank and saturation when exposed to the sun  every tick
 
 **"extraorigins:absorbing"**: makes the player deal +3 damage when wet, makes the player have a 1/20 chance to regenerate 1 health per tick when wet
 
