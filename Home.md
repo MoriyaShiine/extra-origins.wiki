@@ -24,6 +24,8 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:bite_sized_dummy"**: decreases max health by 10, decreases attack damage by 3, decreases movement speed by 0.04
 
+**"extraorigins:large_head"**: makes the player have a large head
+
 **"extraorigins:nimble"**: makes the player immune to FALL, FLY_INTO_WALL, CACTUS, SWEET_BERRY_BUSH, and thorns enchantment damage sources
 
 **"extraorigins:small_appetite"**: makes the player exhaustion decrease 4x slower
