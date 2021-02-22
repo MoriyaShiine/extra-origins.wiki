@@ -22,7 +22,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:bite_sized"**: changes player scale to 0.25
 
-**"extraorigins:bite_sized_dummy"**: decreases max health by 10, decreases attack damage by 3, decreases movement speed by 0.04
+**"extraorigins:bite_sized_dummy"**: decreases max health by 6, decreases attack damage by 3, increases attack speed by 0.5
 
 **"extraorigins:large_head"**: makes the player have a large head
 
