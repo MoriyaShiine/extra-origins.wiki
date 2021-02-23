@@ -36,7 +36,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:piglin_neutrality"**: makes piglins neutral towards the player
 
-**"extraorigins:crossbow_master"**: makes the player deal 2x damage with crossbows
+**"extraorigins:crossbow_master"**: makes the player deal 1.75x damage with crossbows
 
 **"extraorigins:homesick"**: when outside of the nether, the player becomes undead and immune to fire, but apply slowness 2
 
