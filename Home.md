@@ -10,7 +10,7 @@ For the use of data packs, here are the identifiers for the powers added by this
 
 **"extraorigins:flammable"**: take 2x fire damage
 
-**"extraorigins:delicate"**: biomes in the EXTREME_HILLS, THEEND, MEA, and DESERT categories give slowness 1, biomes in the ICY and NETHER category give slowness 2
+**"extraorigins:delicate"**: biomes in the EXTREME_HILLS, THEEND, MESA, and DESERT categories give slowness 1, biomes in the ICY and NETHER category give slowness 2
 
 **"extraorigins:nectarivore"**: can only consume honey bottles
 
