@@ -1,6 +1,6 @@
 Welcome to the extra-origins wiki!
 
-**This is old and I probably won't update it, just read the data files lol**
+_**This is old and I probably won't update it, just read the data files lol**_
 
 For the use of data packs, here are the identifiers for the powers added by this mod:
 
