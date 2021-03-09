@@ -2,6 +2,11 @@ Welcome to the extra-origins wiki!
 
 _**This is old and I probably won't update it, just read the data files lol**_
 
+
+
+
+
+
 For the use of data packs, here are the identifiers for the powers added by this mod:
 
 **"extraorigins:green_thumb"**: can use the origin power keybind to bone meal blocks at the cost of 20 exhaustion
