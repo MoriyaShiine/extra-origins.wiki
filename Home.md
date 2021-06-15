@@ -5,15 +5,15 @@
 **Power Types**
 
 `extraorigins:bone_meal`
--Applies the Bone Meal item effect to the block the entity is looking at. Costs 20 exhaustion, and doesn't work if the block can't have the Bone Meal item used on it. Allows conditions.
+Applies the Bone Meal item effect to the block the entity is looking at. Costs 20 exhaustion, and doesn't work if the block can't have the Bone Meal item used on it. Allows conditions.
 * `key`: A [Key](https://origins.readthedocs.io/en/latest/data_types/key/)
 
 `extraorigins:modify_size`
--Changes the entity's width, height, and drop size. Allows conditions.
+Changes the entity's width, height, and drop size. Allows conditions.
 * `scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
 
 `extraorigins:mob_neutrality`
--Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
+Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
 * `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/data_types/identifier/)
 
 ***
@@ -21,7 +21,7 @@
 **Conditions**
 
 `extraorigins:piglin_safe`
--An [Entity Condition](https://origins.readthedocs.io/en/latest/entity_conditions/) that returns true if the dimension the entity is in is safe for Piglins.
+An [Entity Condition](https://origins.readthedocs.io/en/latest/entity_conditions/) that returns true if the dimension the entity is in is safe for Piglins.
 
 `extraorigins:crossbow_arrow`
--A [Damage Condition](https://origins.readthedocs.io/en/latest/damage_conditions/) that returns true if the entity is an Arrow shot from a Crossbow.
+A [Damage Condition](https://origins.readthedocs.io/en/latest/damage_conditions/) that returns true if the entity is an Arrow shot from a Crossbow.
