@@ -1,4 +1,4 @@
-Welcome to the extra-origins wiki! This wiki does not contain the list of powers, just the list of power types and conditions to help with data pack creation.
+### Welcome to the extra-origins wiki! This wiki does not contain the list of powers, just the list of power types and conditions to help with data pack creation.
 
 **Power Types**
 
