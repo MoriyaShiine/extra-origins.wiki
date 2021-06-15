@@ -14,15 +14,13 @@
 -Changes the entity's width, height, and drop size. Allows conditions.
 
 -Required Keys:
-
---`scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
+* `scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
 
 `extraorigins:mob_neutrality`
 -Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
 
 -Required Keys:
-
---`entity_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/data_types/identifier/)
+* `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/data_types/identifier/)
 
 ***
 
