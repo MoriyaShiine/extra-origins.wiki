@@ -11,7 +11,7 @@
 
 `extraorigins:modify_size`
 -Changes the entity's width, height, and drop size. Allows conditions.
--Required Keys:
+* Required Keys:
 * `scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
 
 `extraorigins:mob_neutrality`
