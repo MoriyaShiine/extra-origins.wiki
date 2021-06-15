@@ -1,5 +1,7 @@
 ### Welcome to the extra-origins wiki! This wiki does not contain the list of powers, just the list of power types and conditions to help with data pack creation.
 
+***
+
 **Power Types**
 
 `extraorigins:bone_meal`
@@ -13,11 +15,12 @@
 --`scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
 
 `extraorigins:mob_neutrality`
-***
 
 -Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
 -Required Keys:
 --`entity_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/data_types/identifier/)
+
+***
 
 **Conditions**
 
