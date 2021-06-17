@@ -9,7 +9,8 @@ Applies the Bone Meal item effect to the block the entity is looking at. Costs 2
 * `key`: A [Key](https://origins.readthedocs.io/en/latest/data_types/key/)
 
 `extraorigins:modify_size`
-Changes the entity's width, height, and drop size. Allows conditions.
+Changes the entity's scale based on the `scale_types` [Array](https://origins.readthedocs.io/en/latest/data_types/array/). Allows conditions.
+* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/data_types/identifier/). Optional, defaults to `extraorigins:modify_size` which contains width, height, and drop size.
 * `scale`: A [Float](https://origins.readthedocs.io/en/latest/data_types/float/)
 
 `extraorigins:mob_neutrality`
