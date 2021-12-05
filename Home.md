@@ -15,7 +15,7 @@ Causes an entity to ride a player. Allows conditions.
 
 `extraorigins:modify_size`
 Changes the entity's scale based on the `scale_types` [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/). Allows conditions.
-* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/data_types/array/) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier/). Optional, defaults to `extraorigins:modify_size` which contains width, height, drop size, and visibility.
+* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier/). Optional, defaults to `extraorigins:modify_size` which contains width, height, drop size, and visibility.
 * `scale`: A [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)
 
 `extraorigins:mob_neutrality`
