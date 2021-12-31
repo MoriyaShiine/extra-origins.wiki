@@ -4,30 +4,43 @@
 
 **Power Types**
 
-`extraorigins:bone_meal`
-Applies the Bone Meal item effect to the block the entity is looking at. Costs a configurable amount of exhaustion, and doesn't work if the block can't have the Bone Meal item used on it. Allows conditions.
-* `exhaustion`: A [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/). Optional, defaults to `0`.
-* `key`: A [Key](https://origins.readthedocs.io/en/latest/types/data_types/key)
+`extraorigins:food_effect_immunity`
+Grants [Status Effect](https://origins.readthedocs.io/en/latest/types/entity_condition_types/status_effect) immunity from food effects, such as Hunger from Rotten Flesh. Allows conditions.
+* `effects`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of [Status Effects](https://origins.readthedocs.io/en/latest/types/entity_condition_types/status_effect). Optional, defaults to an empty set.
+* `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean). Optional, defaults to `false`.
+
+`extraorigins:modify_size`
+Changes the entity's scale. Allows conditions.
+* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier). Optional, defaults to `extraorigins:modify_size` which contains width, height, drop size, and visibility.
+* `scale`: A [Float](https://origins.readthedocs.io/en/latest/types/data_types/float)
+
+
+`extraorigins:prevent_block_slowness`
+Prevents the entity from being slowed by blocks, such as Cobwebs. Allows conditions.
+* `blocks`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of [Blocks](https://origins.readthedocs.io/en/latest/types/block_condition_types/block). Optional, defaults to an empty set.
+* `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean). Optional, defaults to `false`.
+
+`extraorigins:can_walk_on_powder_snow`
+Allows an entity to walk on Powder Snow as if they were wearing Leather Boots. Allows conditions.
 
 `extraorigins:start_riding`
 Causes an entity to ride a player. Allows conditions.
 * `key`: A [Key](https://origins.readthedocs.io/en/latest/types/data_types/key)
 
-`extraorigins:modify_size`
-Changes the entity's scale based on the `scale_types` [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/). Allows conditions.
-* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier/). Optional, defaults to `extraorigins:modify_size` which contains width, height, drop size, and visibility.
-* `scale`: A [Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)
-
 `extraorigins:mob_neutrality`
 Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
-* `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array/) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)
+* `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier).
+* `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean). Optional, defaults to `false`.
 
 ***
 
 **Conditions**
 
+`extraorigins:fertilizable`
+A [Block Condition](https://origins.readthedocs.io/en/latest/types/block_condition_types) that returns true if the block can be interacted with using Bone Meal.
+
 `extraorigins:piglin_safe`
-An [Entity Condition](https://origins.readthedocs.io/en/latest/types/entity_condition_types/) that returns true if the dimension the entity is in is safe for Piglins.
+An [Entity Condition](https://origins.readthedocs.io/en/latest/types/entity_condition_types) that returns true if the dimension the entity is in is safe for Piglins.
 
 `extraorigins:crossbow_arrow`
-A [Damage Condition](https://origins.readthedocs.io/en/latest/types/damage_condition_types/) that returns true if the entity is an Arrow shot from a Crossbow.
+A [Damage Condition](https://origins.readthedocs.io/en/latest/types/damage_condition_types) that returns true if the entity is an Arrow shot from a Crossbow.
