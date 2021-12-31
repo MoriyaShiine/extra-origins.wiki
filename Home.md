@@ -29,7 +29,7 @@ Causes an entity to ride a player. Allows conditions.
 
 `extraorigins:mob_neutrality`
 Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
-* `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier).
+* `entity_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Entity Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier). Optional, defaults to an empty set.
 * `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean). Optional, defaults to `false`.
 
 ***
