@@ -23,7 +23,7 @@ Grants [Status Effect](https://origins.readthedocs.io/en/latest/types/entity_con
 
 `extraorigins:modify_size`
 Changes the entity's scale. Allows conditions.
-* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier). Optional, defaults to `extraorigins:modify_size` which contains width, height, drop size, and visibility.
+* `scale_types`: An [Array](https://origins.readthedocs.io/en/latest/types/data_types/array) of Scale Type [Identifiers](https://origins.readthedocs.io/en/latest/types/data_types/identifier). There is a built in Scale Type that can be used, `extraorigins:modify_size`, which contains width, height, drop size, and visibility.
 * `scale`: A [Float](https://origins.readthedocs.io/en/latest/types/data_types/float)
 
 
