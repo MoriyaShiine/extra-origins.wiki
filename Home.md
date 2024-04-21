@@ -21,7 +21,6 @@ Causes tools to have an innate level of the Unbreaking enchantment that stacks w
 `extraorigins:mob_neutrality`
 Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
 * `entity_condition`: An [Entity Condition](https://origins.readthedocs.io/en/latest/types/entity_condition_types/).
-* `inverted`: A [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/). Optional, defaults to `false`.
 
 `extraorigins:modify_air_strafing_speed`
 Modifies the velocity of an entity while in the air. Allows conditions.
