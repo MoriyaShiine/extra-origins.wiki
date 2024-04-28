@@ -19,7 +19,7 @@ Causes tools to have an innate level of the Unbreaking enchantment that stacks w
 * `level`: An [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/).
 
 `extraorigins:mob_neutrality`
-Prevents mobs from attacking the entity unless the entity attacks first. Allows conditions.
+Prevents mobs from attacking or fleeing from the entity unless the entity attacks first. Allows conditions.
 * `entity_condition`: An [Entity Condition](https://origins.readthedocs.io/en/latest/types/entity_condition_types/).
 
 `extraorigins:modify_air_strafing_speed`
@@ -55,6 +55,9 @@ Allows actions to be run from an in game menu, up to four directions (up, down, 
 * `lost_action`: An [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types) that is executed when the radial menu power is lost. Defaults to `null`.
 * `swap_time`: An [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer) that determines how long it takes to change directions. Defaults to `20`.
 * `default_direction`: The Radial Menu Direction that the power starts at. Defaults to `up`.
+
+`extraorigins:random_power_granter`
+Causes an entity to have 3 additional random powers that change every 5 to 15 minutes.
 
 `extraorigins:start_riding`
 Causes an entity to ride a player. Allows conditions.
